@@ -1,23 +1,19 @@
 {
-  "fecha": "2026-12-07",
+  "fecha": "2026-12-08",
   "repos": {
     "raulveneri": {
       "languages": {
         "JavaScript": 28150,
         "Python": 18379
       },
-      "commits": {
-        "2026-11-08": 7
-      }
+      "commits": {}
     },
     "seo-kit": {
       "languages": {
         "Python": 313796,
         "JavaScript": 121564
       },
-      "commits": {
-        "2026-11-08": 5
-      }
+      "commits": {}
     }
   }
 }
