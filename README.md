@@ -54,7 +54,7 @@ Language percentages use code size in owned public repositories, excluding forks
 
 <img src="assets/en/h-05.svg" alt="Activity" width="100%">
 
-<img src="assets/en/actividad.svg" alt="Commit activity: 0 commits in 30 days · 2 public repositories · through Dec 8, 2026 UTC. Nov 9, 0; Nov 10, 0; Nov 11, 0; Nov 12, 0; Nov 13, 0; Nov 14, 0; Nov 15, 0; Nov 16, 0; Nov 17, 0; Nov 18, 0; Nov 19, 0; Nov 20, 0; Nov 21, 0; Nov 22, 0; Nov 23, 0; Nov 24, 0; Nov 25, 0; Nov 26, 0; Nov 27, 0; Nov 28, 0; Nov 29, 0; Nov 30, 0; Dec 1, 0; Dec 2, 0; Dec 3, 0; Dec 4, 0; Dec 5, 0; Dec 6, 0; Dec 7, 0; Dec 8, 0." width="100%">
+<img src="assets/en/actividad.svg" alt="Commit activity: 0 commits in 30 days · 2 public repositories · through Dec 9, 2026 UTC. Nov 10, 0; Nov 11, 0; Nov 12, 0; Nov 13, 0; Nov 14, 0; Nov 15, 0; Nov 16, 0; Nov 17, 0; Nov 18, 0; Nov 19, 0; Nov 20, 0; Nov 21, 0; Nov 22, 0; Nov 23, 0; Nov 24, 0; Nov 25, 0; Nov 26, 0; Nov 27, 0; Nov 28, 0; Nov 29, 0; Nov 30, 0; Dec 1, 0; Dec 2, 0; Dec 3, 0; Dec 4, 0; Dec 5, 0; Dec 6, 0; Dec 7, 0; Dec 8, 0; Dec 9, 0." width="100%">
 
 Commits authored by me on each repository’s default branch during the last 30 UTC days. Updated daily.
 
