@@ -54,7 +54,7 @@ Los porcentajes reflejan el tamaño del código en repositorios públicos propio
 
 <img src="assets/es/h-05.svg" alt="Actividad" width="100%">
 
-<img src="assets/es/actividad.svg" alt="Actividad de commits: 0 commits en 30 días · 2 repositorios públicos · hasta 10 dic 2026 UTC. 11 nov, 0; 12 nov, 0; 13 nov, 0; 14 nov, 0; 15 nov, 0; 16 nov, 0; 17 nov, 0; 18 nov, 0; 19 nov, 0; 20 nov, 0; 21 nov, 0; 22 nov, 0; 23 nov, 0; 24 nov, 0; 25 nov, 0; 26 nov, 0; 27 nov, 0; 28 nov, 0; 29 nov, 0; 30 nov, 0; 1 dic, 0; 2 dic, 0; 3 dic, 0; 4 dic, 0; 5 dic, 0; 6 dic, 0; 7 dic, 0; 8 dic, 0; 9 dic, 0; 10 dic, 0." width="100%">
+<img src="assets/es/actividad.svg" alt="Actividad de commits: 0 commits en 30 días · 2 repositorios públicos · hasta 11 dic 2026 UTC. 12 nov, 0; 13 nov, 0; 14 nov, 0; 15 nov, 0; 16 nov, 0; 17 nov, 0; 18 nov, 0; 19 nov, 0; 20 nov, 0; 21 nov, 0; 22 nov, 0; 23 nov, 0; 24 nov, 0; 25 nov, 0; 26 nov, 0; 27 nov, 0; 28 nov, 0; 29 nov, 0; 30 nov, 0; 1 dic, 0; 2 dic, 0; 3 dic, 0; 4 dic, 0; 5 dic, 0; 6 dic, 0; 7 dic, 0; 8 dic, 0; 9 dic, 0; 10 dic, 0; 11 dic, 0." width="100%">
 
 Commits de mi autoría en la rama predeterminada de cada repositorio durante los últimos 30 días UTC. Actualización diaria.
 
