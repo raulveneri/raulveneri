@@ -11,7 +11,7 @@
 <circle cx='170' cy='168' r='70' pathLength='100' fill='none' stroke='#83EAC5' stroke-width='28' stroke-dasharray='31 69' stroke-dashoffset='-69' transform='rotate(-90 170 168)'>
   <animate attributeName='stroke-dasharray' values='0 100;0 100;31 69;31 69;0 100' keyTimes='0;0.19999999999999998;0.38;0.9;1' dur='10s' repeatCount='indefinite' />
 </circle>
-<text x='170' y='166' font-size='26' font-weight='600' fill='#FFFFFF' text-anchor='middle' >471 KB</text>
+<text x='170' y='166' font-size='26' font-weight='600' fill='#FFFFFF' text-anchor='middle' >477 KB</text>
 <text x='170' y='188' font-size='13' font-weight='400' fill='#83EAC5' text-anchor='middle' >of code</text>
 
 <rect x='340' y='124' width='14' height='14' rx='3' fill='#A4D541'/>

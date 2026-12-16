@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-14",
+  "fecha": "2026-12-16",
   "repos": {
     "raulveneri": {
       "languages": {
@@ -10,10 +10,12 @@
     },
     "seo-kit": {
       "languages": {
-        "Python": 313796,
-        "JavaScript": 121564
+        "Python": 319991,
+        "JavaScript": 121791
       },
-      "commits": {}
+      "commits": {
+        "2026-12-15": 2
+      }
     }
   }
 }
